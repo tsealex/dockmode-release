@@ -1,9 +1,9 @@
 ---
 name: Bug report
-about: Tell us what went wrong with Mac Dock
+about: Tell us what went wrong with Dock Mode
 ---
 
-**Mac Dock version and build**
+**Dock Mode version and build**
 
 **macOS version and Mac model**
 
