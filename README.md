@@ -2,19 +2,25 @@
 
 Switch between sets of pinned apps from the menu bar without closing your open apps. Keep a different Dock for each desktop or switch manually.
 
-**[Download Dock Mode for Apple silicon](https://github.com/tsealex/dockmode-release/releases/latest)** · macOS 13 or later · [All releases](https://github.com/tsealex/dockmode-release/releases)
+**[Download Dock Mode for Apple silicon](https://github.com/tsealex/dockmode-release/releases/latest/download/Dock-Mode.pkg)** · macOS 13 or later · [Latest release notes](https://github.com/tsealex/dockmode-release/releases/latest)
 
 ## Install
 
-Build 0.9.10 is listed as **Mac Dock** and stores its data in `~/Library/Application Support/DockProfiles/`. Quit it before opening Dock Mode.
+Open **Dock-Mode.pkg** and follow the installer. Dock Mode installs in `~/Applications` for your account and opens automatically. Leave **Launch at Login** checked if you want it to start when you sign in.
 
-1. Open the downloaded disk image and drag the app into **Applications**.
-2. Launch the app from Applications. It backs up your Dock and saves your pins as **Default**.
-3. Choose **New Dock** in the menu bar, then arrange your pins. Switch back to **Default** whenever you like.
+## Create your first Dock
 
-Dock Mode updates your Dock preferences and restarts the Dock when applying a layout. Automatic desktop detection uses private macOS APIs and may change with macOS updates. You can turn it off in Settings and switch manually.
+1. On first launch, Dock Mode backs up your Dock and saves your current pins as **Default**.
+2. Choose **New Dock** from the menu bar to copy your current layout. Pin, remove, or rearrange apps in the Dock.
+3. Choose **Default** from the menu bar to switch back. Your apps stay open.
 
-Use **Quit** from the menu bar to save changes and restore your Default layout before updating or uninstalling. Your profiles and original backup live in `~/Library/Application Support/DockMode/`.
+Each desktop remembers the Dock you choose there. To switch manually, turn off **Remember Dock for Each Space** in **Settings**. Desktop detection uses private macOS APIs and may change with macOS updates.
+
+Dock Mode updates your Dock preferences and restarts the Dock when applying a different layout. Choose **Quit** from the menu bar to save your changes and restore **Default**. Your profiles and original backup are in `~/Library/Application Support/DockMode/`.
+
+## Update
+
+Choose **Check for Update** from the Dock Mode menu. If your version doesn’t support in-app updates, choose **Quit** and run the latest installer. An older copy in `/Applications` stays in place. Open the updated copy from `~/Applications`.
 
 ## Feedback
 
